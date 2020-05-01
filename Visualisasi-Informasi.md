@@ -31,3 +31,43 @@ Untuk dapat menyajikan sejumlah besar informasi sekaligus maka kita perlu menger
 3. Menentukan teknik visualisasi. Teknik visualisasi merupakan bentuk visual yang digunakan untuk menampilkan data. Secara umum teknik visualisasi terdiri dari Pie Chart (diagram lingkaran), Bar Chart (diagram batang), line chart (diagram garis), atau gabungan antara bar chart dan line chart. Pada tahap ini, kita menganisa teknik yang tepat untuk setiap cross tabulation yang sudah dibuat pada tahap sebelumnya.
 
 4. Menentukan layout. Tahap layouting merupakan tahap menentukan posisi dari setiap visualisasi pada layar utama visualisasi agar pengguna dapat menerima sejumlah besar informasi sekaligus. Oleh sebab itu halaman visualisasi sebaiknya merupakan single page sehingga aspek penyampaian informasi secara sekaligus dapat terpenuhi.
+
+**Menentukan Data Row**
+Data row dapat bersumber dari berbagai macam sumber daya terstruktur misalnya sql, json, excel, csv, atau xml. Data row tersebut harus disesuaikan dengan framework pengembangan yang kita gunakan. Misalnya jika kita menggunakan Codeigniter sebagai framework pengembangan maka data row harus tersedia dalam format array PHP. Sumber data dapat berupa sql database atau JSON file.
+
+Studi kasus ini menggunakan sumber data dalam format file JSON. Oleh sebab itu kita memerlukan prosedur untuk mengkonversi data pada file JSON menjadi data dalam format Array PHP.
+
+**Menyiapkan Data dalam File JSON**
+Studi kasus ini adalah menggunakan sumber data dari file JSON. Anda dapat memperoleh data tersebut di repostori Github. Untuk menggunakan file JSON tersebut pada project Codeigniter, buat folder pada proyek Codeigniter visin-gcharts/assets dan letakkan file json di dalamnya.
+
+**Menyusun Problem Statement**
+Berdasarkan data row yang sudah kita peroleh, problem statement dapat kita susun. Problem statement yang mungkin diperoleh dari data row terebut diantaranya adalah:
+1. Bagaimana data penjualan berdasarkan region.
+2. Bagaimana data penjualan berdasdarkan sales.
+3. Bagaimana data penjualan berdasarkan produk.
+4. Bagaimana data penjualan berdasarkan bulan di tahun tertentu.
+
+Problem statement tidak terbatas seperti yang dicontohkan diatas. Penentuan problem statement sangat dipengaruhi oleh target pengguna. Oleh sebab itu, sebaiknya kita menentukan target pengguna terlebih dahulu dan juga melakukan wawancara untuk memperoleh problem statement yang tepat.
+
+Data penjualan kita peroleh dari variabel Units untuk setiap item yang terjual. Oleh sebab itu pada tahap berikutnya kita perlu untuk menentukan algoritma agar diperoleh akumasi jumlah units berdasarkan kategori yang kita tentukan.
+
+**Tahap Visualisasi**
+
+1. Membuat layout dengan menambahkan code berikut ke file visin.php:
+
+![6](https://user-images.githubusercontent.com/56033563/80801333-349a2180-8bd6-11ea-973f-0cb6cdc48fd1.PNG)
+
+2. Kemudian menambahkan variabel yang akan dibuat, misalnya saya akan menambahkan variabel penjualan. Variabel ini berfungsi untuk mengambil data yang ada dari file controller Visin.php
+
+![5](https://user-images.githubusercontent.com/56033563/80801482-c013b280-8bd6-11ea-842e-41a258f8059d.PNG)
+
+3. Lalu menambahkan drawchart yang berfungsi untuk menggambar grafik pada layar
+
+![7](https://user-images.githubusercontent.com/56033563/80801538-f5200500-8bd6-11ea-92e9-a2cfbd0e2036.PNG)
+
+4. Selanjutnya agar tampilan visualisasi data dapat ditampilkan, tambahkan referensi grafik Google Charts pada fungsi drawchart.
+
+https://github.com/sastra1700016055/Visualisasi-Informasi/issues/1#issuecomment-622425340
+
+5. Kemudian  membuka file Visin.php dalam folder controller. Tambahkan function index untuk menampilkan output.
+
