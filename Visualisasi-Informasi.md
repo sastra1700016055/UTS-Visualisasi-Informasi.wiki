@@ -79,3 +79,7 @@ Data penjualan kita peroleh dari variabel Units untuk setiap item yang terjual. 
 
 Berikut adalah hasil tampilan grafik yang telah dibuat:
 
+![11](https://user-images.githubusercontent.com/56033563/80826580-b147f280-8c0c-11ea-9bb3-b454cb4ec9cb.PNG)
+![12](https://user-images.githubusercontent.com/56033563/80826661-d2a8de80-8c0c-11ea-9d4e-979af903aa9f.PNG)
+![13](https://user-images.githubusercontent.com/56033563/80826758-f66c2480-8c0c-11ea-8272-3c44cfc78ef3.PNG)
+![4](https://user-images.githubusercontent.com/56033563/80826817-0e43a880-8c0d-11ea-9e03-aff9cabfd119.PNG)
