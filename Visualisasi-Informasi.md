@@ -67,7 +67,15 @@ Data penjualan kita peroleh dari variabel Units untuk setiap item yang terjual. 
 
 4. Selanjutnya agar tampilan visualisasi data dapat ditampilkan, tambahkan referensi grafik Google Charts pada fungsi drawchart.
 
-https://github.com/sastra1700016055/Visualisasi-Informasi/issues/1#issuecomment-622425340
+![8](https://user-images.githubusercontent.com/56033563/80826461-7a71dc80-8c0c-11ea-9493-f01a44da4177.PNG)
 
 5. Kemudian  membuka file Visin.php dalam folder controller. Tambahkan function index untuk menampilkan output.
+
+![9](https://user-images.githubusercontent.com/56033563/80826214-0d5e4700-8c0c-11ea-8581-0cf4a6e91c26.PNG)
+
+6. Setelah itu menambahkan function untuk grafik yang akan ditampilkan
+
+![10](https://user-images.githubusercontent.com/56033563/80826339-40083f80-8c0c-11ea-92ad-efeaf0ccdb82.PNG)
+
+Berikut adalah hasil tampilan grafik yang telah dibuat:
 
